@@ -1,0 +1,21 @@
+{
+  "name": "teamclaws",
+  "displayName": "TeamClaws",
+  "description": "Connect Antigravity to your TeamClaws cloud workspaces to pair devices, run projects and shell commands, manage chats, and share workspace file links.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my TeamClaws workspaces and check pairing status",
+    "Put this project on my TeamClaws workspace and verify it runs",
+    "Read recent workspace chat history or get a link to a file"
+  ],
+  "author": {
+    "name": "TeamClaws",
+    "url": "https://teamclaws.com"
+  },
+  "homepage": "https://teamclaws.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GetTeamClaws/teamclaws-antigravity"
+  }
+}
